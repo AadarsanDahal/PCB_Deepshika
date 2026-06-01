@@ -1,0 +1,51 @@
+0_master Soldering practice (test Pad 5*5 mm)  == Done
+
+1_LED_basic_circuit == Done
+
+2_push_buzzer == Done
+
+_rgb_led_mixer_using_3_switch
+ Components: - RGB LED - 3 switches - 3 resistors 
+ Learning: - RGB color mixing 
+- Independent channel control 
+- Multiple output control 
+
+Output: - Students create colors manually using switches
+
+
+
+
+capacitor_delay_led
+Components:
+- Capacitor
+- LED
+- Resistor
+- Switch
+Learning:
+- Capacitor charging/discharging
+- Energy storage
+- Delay timing effect
+Output:
+- LED slowly fades after switch OFF
+
+
+
+
+_mini_fan_motor
+Components:
+- DC motor
+- Propeller
+- Switch
+- Transistor
+- Diode
+Learning:
+- Motor mechanics
+- Rotational movement
+- Switching loads safely
+
+
+Output:
+- Switch turns fan ON
+
+
+
